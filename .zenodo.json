@@ -1,0 +1,15 @@
+{
+  "upload_type": "software",
+  "title": "Code for \"Does deterministic inversion of diffusion models reproduce human brightness illusions?\"",
+  "creators": [
+    {"name": "Awano, Naoyuki", "affiliation": "Kokushikan University"}
+  ],
+  "description": "<p>Code that generates the stimuli of six brightness illusions, runs a 50-step deterministic inversion of every stimulus with ten diffusion models, computes the outputs of 12 DoG-family baseline models on the same stimuli, computes the metrics and summary tables, and draws the results figures of the article.</p><p>Licence: MIT, except <code>pixdit_core/</code> (NVIDIA Source Code License NSCLv1, non-commercial use only) and <code>adm_core/</code> (MIT, OpenAI). See README.md.</p>",
+  "license": "mit",
+  "access_right": "open",
+  "keywords": ["brightness illusions", "diffusion models", "deterministic inversion", "difference of Gaussians"],
+  "related_identifiers": [
+    {"identifier": "10.5281/zenodo.25275441", "relation": "compiles", "resource_type": "dataset", "scheme": "doi"},
+    {"identifier": "10.5281/zenodo.25275796", "relation": "compiles", "resource_type": "dataset", "scheme": "doi"}
+  ]
+}

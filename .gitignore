@@ -1,0 +1,10 @@
+# Data (published separately) and model weights
+output/
+models/
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments (.venv, .venvw, ...)
+.venv*/
